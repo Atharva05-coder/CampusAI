@@ -1,4 +1,4 @@
-;# SIES GPT — V3 ingestion update
+CampusAI— V3 ingestion update
 
 ## What this fixes
 
